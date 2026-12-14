@@ -11,9 +11,14 @@ To write a Python program that defines a function which accepts two values and r
 5. Call the `result` function with the user-provided values.
 
 ## 🧾 Program
-
-Add code Here
+```python
+if b==0:
+    print("a is not allowed to divide by b")
+else:
+    modulo=result(a,b)
+    print("modulo is",modulo)
 
 ## Output
+<img width="1181" height="278" alt="image" src="https://github.com/user-attachments/assets/6df5d0a9-7808-4bc4-9a16-f05ad8636fc9" />
 
 ## Result
