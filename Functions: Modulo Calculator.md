@@ -17,7 +17,7 @@ if b==0:
 else:
     modulo=result(a,b)
     print("modulo is",modulo)
-
+```
 ## Output
 <img width="1181" height="278" alt="image" src="https://github.com/user-attachments/assets/6df5d0a9-7808-4bc4-9a16-f05ad8636fc9" />
 
